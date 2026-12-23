@@ -6,3 +6,5 @@ backend/order-service/data/support-requests.json.tmp
 backend/order-service/data/users.json
 backend/order-service/data/users.json.tmp
 backend/order-service/data/admin-key.txt
+docs/demo-script.md
+docs/защита-кратко.md
