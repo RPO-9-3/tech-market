@@ -1,0 +1,56 @@
+<div class="site-layout">
+  <header class="site-header">
+    <div class="header-inner shell-width">
+      <a class="brand" href="/web/" data-nav-link aria-label="TechMarket — главная">
+        <span class="brand-mark" aria-hidden="true">Tm</span>
+        <span class="brand-copy">TechMarket<small>КОМПЛЕКТУЮЩИЕ ДЛЯ ПК</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="/web/" data-nav-link data-nav-key="home">Главная</a>
+        <a href="/web/catalog" data-nav-link data-nav-key="catalog">Каталог</a>
+        <a href="/web/how-to-order" data-nav-link data-nav-key="how-to-order">Как заказать</a>
+        <a href="/web/about" data-nav-link data-nav-key="about">О сайте</a>
+        <a href="/web/support" data-nav-link data-nav-key="support">Поддержка</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="service-status" id="service-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="service-label">Проверяем сервисы</span>
+        </span>
+        <a class="account-link" id="account-link" href="/web/account" data-nav-link data-nav-key="account">Войти</a>
+        <a class="cart-link" href="/web/cart" data-nav-link data-nav-key="cart" aria-label="Открыть корзину">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3.5 4.5h2l2.1 10.1a1.6 1.6 0 0 0 1.6 1.3h7.6a1.6 1.6 0 0 0 1.5-1.1l1.3-6.1H6.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="9.6" cy="19.2" r="1.1" fill="currentColor"/>
+            <circle cx="17.1" cy="19.2" r="1.1" fill="currentColor"/>
+          </svg>
+          <span>Корзина</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell-width route-view" id="route-view" tabindex="-1">
+    <div class="page-loading">Загружаем каталог…</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner shell-width">
+      <a class="brand footer-brand" href="/web/" data-nav-link>
+        <span class="brand-mark" aria-hidden="true">Tm</span>
+        <span class="brand-copy">TechMarket<small>КОМПЛЕКТУЮЩИЕ ДЛЯ ПК</small></span>
+      </a>
+      <p>Подбор комплектующих для домашнего компьютера.</p>
+      <div class="footer-links">
+        <a href="/web/about" data-nav-link>О сайте</a>
+        <a href="/web/support" data-nav-link>Поддержка</a>
+        <a class="footer-top" href="/web/" data-nav-link>На главную ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
